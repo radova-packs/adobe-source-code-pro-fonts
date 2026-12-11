@@ -1,34 +1,34 @@
-# [PACKAGE_NAME] 
+# ADOBE SOURCE CODE PRO FONTS 
 
-[![Guides](https://img.shields.io/badge/Documentation-packer.radova-0969DA?style=for-the-badge)](https://packer.radova/[PACKAGE_NAME])
-[![Report](https://img.shields.io/badge/Report-Issue-CF222E?style=for-the-badge)](https://github.com/[REPO_TARGET]/tracker/issues)
-[![Forum](https://img.shields.io/badge/Forum-Discussion-2DA44E?style=for-the-badge)](https://github.com/[REPO_TARGET]/tracker/discussions/landing)
+[![Guides](https://img.shields.io/badge/Documentation-packer.radova-0969DA?style=for-the-badge)](https://radova-packs.github.io/adobe-source-code-pro-fonts)
+[![Report](https://img.shields.io/badge/Report-Issue-CF222E?style=for-the-badge)](https://github.com/radova-packs/tracker/issues)
+[![Forum](https://img.shields.io/badge/Forum-Discussion-2DA44E?style=for-the-badge)](https://github.com/radova-packs/tracker/discussion)
 
 **DESCRIPTION**  
 
-[PACKAGE_DESCRIPTOR]
+Monospaced font family for user interface and coding environments
 
 
 **OVERVIEW**
 
 | Meta              | Description       |
 |-------------------|-------------------|
-| Architecture      | [ARCH_DATA]       |   
-| Repository        | [REPO_DATA]       |
-| Upstream          | [UPST_DATA]       |   
-| License(s)        | [LICE_DATA]       |   
-| Maintainers       | [MAIN_DATA]       |   
-| Package Size      | [SIZE_DATA]       |   
-| Installed Sise    | [INST_DATA]       |   
-| Last Buid         | [LAST_DATA]       |    
-| Last Updated      | [UPDT_DATA]       |   
-| Signature Date    | [SIGN_DATA]       | 
+| Architecture      | any       |   
+| Repository        | Extra       |
+| Upstream          | https://adobe-fonts.github.io/source-code-pro/       |   
+| License(s)        | OFL-1.1       |   
+| Maintainers       | Al Muhdil Karim       |   
+| Package Size      | 934.4 KB       |   
+| Installed Sise    | 1.9 MB       |   
+| Last Buid         | 2024-07-03 22:04 UTC       |    
+| Last Updated      | 2024-07-03 22:11 UTC       |   
+| Signature Date    | 2024-07-03 22:09 UTC       | 
 
 **DEPENDENCIES**
 
-| Main              | Make                | Optional              | Check               | Required     | 
-|-------------------|---------------------|-----------------------| --------------------| -------------|
-| [DEPS_DATA]       | [MAKE_DATA]         |  [OPTS_DATA]          | [CHECK_DATA]        | [REQS_DATA]  |
+| Main | Make | Optional | Check | Required |
+|------|------|----------|-------|----------|
+| None | None | None     | None  | None     |
 
 
 
